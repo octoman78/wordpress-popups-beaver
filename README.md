@@ -1,6 +1,5 @@
-////////////////////////////////////////////////////////////
-// Popup component installation, behavior, and maintenance //
-////////////////////////////////////////////////////////////
+
+**Popup component installation, behavior, and maintenance**
 
 FILES
 - popups.php: CPT, publication/activation/location rules, assets, shortcode,
@@ -65,9 +64,9 @@ DISPLAY RULES
 - Publication status is
   shown by WordPress next to the title.
 
-////////////////////////////////////////////////////////////
-// Preview a saved popup through a private administrator link //
-////////////////////////////////////////////////////////////
+
+**Preview a saved popup through a private administrator link**
+
 PREVIEW POPUP
 Save/update the popup, then use Preview popup in its Publish box. The signed
 link opens only that popup, including disabled entries and saved drafts.
@@ -75,9 +74,8 @@ Only logged-in administrators with edit permission can use the link.
 Preview bypasses activation, location, delay, and dismissal cookies.
 The retired Preview Mode switch is not included in the bundled fields.
 
-////////////////////////////////////////////////////////////
-// Add acceptance and temporary bypass buttons in Beaver Builder //
-////////////////////////////////////////////////////////////
+
+**Add acceptance and temporary bypass buttons in Beaver Builder**
 BUTTON CLASSES
 Open the button module's Advanced tab, find the CSS Class field in the
 HTML Element section, and enter one of these classes without a leading dot.
