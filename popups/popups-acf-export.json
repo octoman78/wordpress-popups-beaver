@@ -1,0 +1,203 @@
+[
+  {
+    "key": "group_6abad09910cc7",
+    "title": "Popups",
+    "fields": [
+      {
+        "key": "field_6abad099986c2",
+        "label": "Activate Popup",
+        "name": "activate_popup",
+        "aria-label": "",
+        "type": "true_false",
+        "instructions": "",
+        "required": 0,
+        "conditional_logic": 0,
+        "wrapper": {
+          "width": "25",
+          "class": "",
+          "id": ""
+        },
+        "message": "",
+        "default_value": 0,
+        "allow_in_bindings": 0,
+        "ui_on_text": "Enabled",
+        "ui_off_text": "Disabled",
+        "ui": 1
+      },
+      {
+        "key": "field_6abc26707c254",
+        "label": "Duration",
+        "name": "duration",
+        "aria-label": "",
+        "type": "text",
+        "instructions": "After acceptance/dismissal, how many days should pass until the popup is re-enabled?",
+        "required": 0,
+        "conditional_logic": 0,
+        "wrapper": {
+          "width": "25",
+          "class": "",
+          "id": ""
+        },
+        "default_value": "",
+        "maxlength": "",
+        "allow_in_bindings": 0,
+        "placeholder": "",
+        "prepend": "",
+        "append": "Days"
+      },
+      {
+        "key": "field_6abc2733752a9",
+        "label": "Delay",
+        "name": "delay",
+        "aria-label": "",
+        "type": "text",
+        "instructions": "How many seconds until the popup shows on the screen",
+        "required": 0,
+        "conditional_logic": 0,
+        "wrapper": {
+          "width": "25",
+          "class": "",
+          "id": ""
+        },
+        "default_value": "",
+        "maxlength": "",
+        "allow_in_bindings": 0,
+        "placeholder": "",
+        "prepend": "",
+        "append": "Seconds"
+      },
+      {
+        "key": "field_6abc2bab9783f",
+        "label": "Location",
+        "name": "location",
+        "aria-label": "",
+        "type": "group",
+        "instructions": "",
+        "required": 0,
+        "conditional_logic": 0,
+        "wrapper": {
+          "width": "",
+          "class": "",
+          "id": ""
+        },
+        "layout": "block",
+        "sub_fields": [
+          {
+            "key": "field_6abc2be897840",
+            "label": "Sitewide",
+            "name": "location_sitewide",
+            "aria-label": "",
+            "type": "true_false",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+              "width": "20",
+              "class": "",
+              "id": ""
+            },
+            "message": "",
+            "default_value": 1,
+            "allow_in_bindings": 0,
+            "ui_on_text": "On",
+            "ui_off_text": "Off",
+            "ui": 1
+          },
+          {
+            "key": "field_6abc2798a1d81",
+            "label": "Selected Pages",
+            "name": "location_pages_selected",
+            "aria-label": "",
+            "type": "post_object",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": [
+              [
+                {
+                  "field": "field_6abc2be897840",
+                  "operator": "!=",
+                  "value": "1"
+                }
+              ]
+            ],
+            "wrapper": {
+              "width": "40",
+              "class": "",
+              "id": ""
+            },
+            "post_type": [
+              "page",
+              "post"
+            ],
+            "post_status": "",
+            "taxonomy": "",
+            "return_format": "id",
+            "multiple": 1,
+            "allow_null": 0,
+            "allow_in_bindings": 0,
+            "bidirectional": 0,
+            "ui": 1,
+            "bidirectional_target": []
+          },
+          {
+            "key": "field_6abc2c0597841",
+            "label": "Excluded Pages",
+            "name": "location_pages_excluded",
+            "aria-label": "",
+            "type": "post_object",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": [
+              [
+                {
+                  "field": "field_6abc2be897840",
+                  "operator": "==",
+                  "value": "1"
+                }
+              ]
+            ],
+            "wrapper": {
+              "width": "40",
+              "class": "",
+              "id": ""
+            },
+            "post_type": [
+              "page",
+              "post"
+            ],
+            "post_status": "",
+            "taxonomy": "",
+            "return_format": "id",
+            "multiple": 1,
+            "allow_null": 0,
+            "allow_in_bindings": 0,
+            "bidirectional": 0,
+            "ui": 1,
+            "bidirectional_target": []
+          }
+        ]
+      }
+    ],
+    "location": [
+      [
+        {
+          "param": "post_type",
+          "operator": "==",
+          "value": "popups"
+        }
+      ]
+    ],
+    "menu_order": 0,
+    "position": "acf_after_title",
+    "style": "seamless",
+    "label_placement": "top",
+    "instruction_placement": "field",
+    "hide_on_screen": "",
+    "active": true,
+    "description": "",
+    "show_in_rest": 0,
+    "display_title": "",
+    "allow_ai_access": false,
+    "ai_description": ""
+  }
+]
