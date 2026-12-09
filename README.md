@@ -1,3 +1,9 @@
+**WordPress Popups for Beaver Builder**
+Using Custom Post Types and ACF
+**Version:** 1.0.0  
+**Author:** Alvaro Ramos
+
+**Last Update:** Dec 9, 2026
 
 **Popup component installation, behavior, and maintenance**
 
